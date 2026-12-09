@@ -145,6 +145,12 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .row-period { font-family: var(--meta); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
 .rows h4 { font-family: var(--display); font-weight: 600; font-size: 1.1rem; line-height: 1.25; }
 .rows li p:not(.row-period) { color: var(--muted); font-size: 0.93rem; margin-top: 2px; }
+.col-title.spaced { margin-top: 40px; }
+.col-intro { color: var(--text); font-size: 0.98rem; margin-bottom: 14px; max-width: 34em; }
+.row-points { margin-top: 8px; display: grid; gap: 4px; }
+.rows .row-points li { display: block; position: relative; padding: 0 0 0 14px; margin: 0; border: 0; color: var(--muted); font-size: 0.9rem; line-height: 1.45; }
+.rows .row-points li + li { padding-top: 0; margin-top: 0; border-top: 0; }
+.rows .row-points li::before { content: ''; position: absolute; left: 0; top: 0.55em; width: 5px; height: 5px; border-radius: 50%; background: var(--yellow); }
 .mini { margin-top: 24px; display: grid; gap: 10px; }
 .mini div { display: grid; grid-template-columns: 130px 1fr; gap: 20px; }
 .mini dt { font-family: var(--meta); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
